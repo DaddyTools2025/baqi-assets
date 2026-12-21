@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "scanner": {
+    "rules": [
+      {
+        "id": "sc_dairy",
+        "enabled": true,
+        "whenRatings": ["D", "BB", "A", "AAA"],
+        "matchKeywords": ["果葡糖浆", "高果糖浆", "白砂糖", "蔗糖", "三氯蔗糖", "阿斯巴甜", "安赛蜜"],
+        "badge": "深度评测",
+        "title": "网红“0蔗糖”酸奶实测避雷",
+        "desc": "看看哪些是真无糖配料表，直接点开公众号原文",
+        "ctaText": "看实测",
+        "type": "oa",
+        "articleUrl": "https://mp.weixin.qq.com/s/ARxhdp820g4nmzBHa42xXg"
+      },
+      {
+        "id": "sc_transfat",
+        "enabled": true,
+        "whenRatings": ["D", "BB"],
+        "matchKeywords": ["反式脂肪", "氢化植物油", "代可可脂", "起酥油", "人造奶油", "植脂末"],
+        "badge": "避雷专刊",
+        "title": "饼干里的反式脂肪马甲怎么认？",
+        "desc": "一篇讲清配料表隐蔽词与儿童零食替代思路",
+        "ctaText": "读原文",
+        "type": "oa",
+        "articleUrl": "https://mp.weixin.qq.com/s/SiXCzwGvVThg4_5eJUThFg"
+      },
+      {
+        "id": "sc_meat",
+        "enabled": true,
+        "whenRatings": ["D", "BB"],
+        "matchKeywords": ["卡拉胶", "黄原胶", "呈味核苷酸二钠", "谷氨酸钠", "亚硝酸钠"],
+        "badge": "避雷专刊",
+        "title": "儿童牛排拼接胶实测拆解",
+        "desc": "买原切肉看哪两个指标，少交智商税",
+        "ctaText": "看拆解",
+        "type": "oa",
+        "articleUrl": "https://mp.weixin.qq.com/s/uDilDQqHZ2fRJfkRLgLMiw"
+      },
+      {
+        "id": "sc_jd_snack_template",
+        "enabled": false,
+        "whenRatings": ["D", "BB"],
+        "matchKeywords": ["白砂糖", "反式脂肪", "果葡糖浆"],
+        "badge": "红榜平替",
+        "title": "配料表干净款儿童零食（替换为你自己的联盟标题）",
+        "desc": "仅生牛乳/无添加游离糖",
+        "price": "¥29.9",
+        "ctaText": "去看看",
+        "type": "mini",
+        "appId": "wx91d27dbf599dff74",
+        "url": "https://u.jd.com/AGkDTJP"
+      }
+    ],
+    "fallback": [
+      {
+        "id": "sc_fb_cookie",
+        "enabled": true,
+        "badge": "红黑榜",
+        "title": "儿童零食怎么避开“科技狠活”？",
+        "desc": "查看公众号完整实测与红榜筛选逻辑",
+        "ctaText": "去阅读",
+        "type": "oa",
+        "articleUrl": "https://mp.weixin.qq.com/s/SiXCzwGvVThg4_5eJUThFg"
+      }
+    ]
+  },
+  "roadmap": {
+    "stageRecs": {
+      "pre": [
+        {
+          "id": "rm_pre_jd",
+          "enabled": false,
+          "badge": "严选清单",
+          "title": "备孕叶酸 / 体检攻略（填入真实联盟链后改 enabled:true）",
+          "desc": "理性筛查、拒绝智商税",
+          "ctaText": "去看看",
+          "type": "mini",
+          "appId": "wx91d27dbf599dff74",
+          "url": ""
+        }
+      ],
+      "preg": [
+        {
+          "id": "rm_preg_food",
+          "enabled": true,
+          "badge": "省钱通道",
+          "title": "懒得做饭？顺手领张外卖神券",
+          "desc": "孕期别硬扛油烟，领券点餐更省心",
+          "ctaText": "领神券",
+          "type": "mini",
+          "appId": "wx91d27dbf599dff74",
+          "url": "https://u.jd.com/AGkDTJP"
+        }
+      ],
+      "parenting": [
+        {
+          "id": "rm_pp_dairy",
+          "enabled": true,
+          "badge": "实测避雷",
+          "title": "给娃买酸奶/零食前先看这篇",
+          "desc": "公众号直跳，看配料表实测避坑",
+          "ctaText": "看实测",
+          "type": "oa",
+          "articleUrl": "https://mp.weixin.qq.com/s/ARxhdp820g4nmzBHa42xXg"
+        }
+      ]
+    },
+    "taskRecs": {
+      "w6_1": {
+        "id": "task_w6_1",
+        "enabled": true,
+        "ctaText": "领外卖券 ›",
+        "title": "京东外卖神券",
+        "type": "mini",
+        "appId": "wx91d27dbf599dff74",
+        "url": "https://u.jd.com/AGkDTJP"
+      },
+      "w36_1": {
+        "id": "task_w36_1_tpl",
+        "enabled": false,
+        "ctaText": "待产包清单 ›",
+        "title": "奶爸严选待产包",
+        "type": "mini",
+        "appId": "wx91d27dbf599dff74",
+        "url": ""
+      },
+      "sk3": {
+        "id": "task_sk3_tpl",
+        "enabled": false,
+        "ctaText": "高铁米粉严选 ›",
+        "title": "无添加高铁米粉",
+        "type": "mini",
+        "appId": "wx91d27dbf599dff74",
+        "url": ""
+      }
+    }
+  }
+}
