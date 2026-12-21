@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "oaName": "爸气生活指南",
+  "oaUsername": "gh_cf6c06adb551",
+  "baseCount": 10086,
+  "feedbackList": [
+    { "user": "上海宝妈", "content": "太好用了！扫一下就知道能不能吃。" },
+    { "user": "程序员爸爸", "content": "位置权重算法有点东西，必须支持！" },
+    { "user": "金融同行", "content": "把风控用到带娃上，是个狠人。" },
+    { "user": "广州辣妈", "content": "红黑榜太实用了，省了好多做功课时间。" }
+  ],
+  "articles": [
+    {
+      "id": 1,
+      "title": "🔴 号称0蔗糖？配料表第一位却是它！这款网红酸奶塌房了",
+      "tag": "黑榜置顶",
+      "views": "10w+",
+      "icon": "🥛",
+      "isSticky": true,
+      "link": "https://mp.weixin.qq.com/s/ARxhdp820g4nmzBHa42xXg"
+    },
+    {
+      "id": 2,
+      "title": "深度评测：市面5款儿童牛奶，只有这2款是真生牛乳",
+      "tag": "红榜推荐",
+      "views": "4.2w",
+      "icon": "🐄",
+      "isSticky": false,
+      "link": ""
+    },
+    {
+      "id": 3,
+      "title": "金融奶爸实操：我是如何用“套利思维”给娃存够学费的？",
+      "tag": "财商教育",
+      "views": "2.8w",
+      "icon": "💰",
+      "isSticky": false,
+      "link": ""
+    }
+  ],
+  "posts": [
+    {
+      "id": 1001,
+      "kind": "black",
+      "title": "紧急避雷！这款“儿童牛排”全是胶，你还在给孩子交智商税？",
+      "img": "https://images.unsplash.com/photo-1600891964092-4316c288032e?q=80&w=600&auto=format&fit=crop",
+      "risk": "重组肉/卡拉胶",
+      "level": "D",
+      "user": "金融奶爸",
+      "time": "实测精选",
+      "is_sticky": true,
+      "articleUrl": "https://mp.weixin.qq.com/s/uDilDQqHZ2fRJfkRLgLMiw",
+      "cps": null
+    },
+    {
+      "id": 1002,
+      "kind": "black",
+      "title": "号称0蔗糖？配料表第一位却是它！这款网红酸奶塌房了",
+      "img": "https://images.unsplash.com/photo-1563636619-e9143da7973b?q=80&w=600&auto=format&fit=crop",
+      "risk": "果葡糖浆",
+      "level": "D",
+      "user": "热心市民王先生",
+      "time": "实测精选",
+      "is_sticky": false,
+      "articleUrl": "https://mp.weixin.qq.com/s/ARxhdp820g4nmzBHa42xXg",
+      "cps": null
+    },
+    {
+      "id": 1003,
+      "kind": "black",
+      "title": "毁掉孩子血管的“甜蜜杀手”，就藏在这包饼干里！",
+      "img": "https://images.pexels.com/photos/230325/pexels-photo-230325.jpeg?auto=compress&cs=tinysrgb&w=600",
+      "risk": "反式脂肪",
+      "level": "D",
+      "user": "成分党妈妈",
+      "time": "实测精选",
+      "is_sticky": false,
+      "articleUrl": "https://mp.weixin.qq.com/s/SiXCzwGvVThg4_5eJUThFg",
+      "cps": null
+    }
+  ]
+}
