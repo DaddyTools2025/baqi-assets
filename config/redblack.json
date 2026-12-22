@@ -4,10 +4,22 @@
   "oaUsername": "gh_cf6c06adb551",
   "baseCount": 10086,
   "feedbackList": [
-    { "user": "上海宝妈", "content": "太好用了！扫一下就知道能不能吃。" },
-    { "user": "程序员爸爸", "content": "位置权重算法有点东西，必须支持！" },
-    { "user": "金融同行", "content": "把风控用到带娃上，是个狠人。" },
-    { "user": "广州辣妈", "content": "红黑榜太实用了，省了好多做功课时间。" }
+    {
+      "user": "上海宝妈",
+      "content": "太好用了！扫一下就知道能不能吃。"
+    },
+    {
+      "user": "程序员爸爸",
+      "content": "位置权重算法有点东西，必须支持！"
+    },
+    {
+      "user": "金融同行",
+      "content": "把风控用到带娃上，是个狠人。"
+    },
+    {
+      "user": "广州辣妈",
+      "content": "红黑榜太实用了，省了好多做功课时间。"
+    }
   ],
   "articles": [
     {
@@ -18,6 +30,106 @@
       "icon": "🥛",
       "isSticky": true,
       "link": "https://mp.weixin.qq.com/s/ARxhdp820g4nmzBHa42xXg"
+    },
+    {
+      "id": 110,
+      "title": "娃的照片别只堆手机：Immich 4.0 自建相册实操",
+      "tag": "极客工具",
+      "views": "12-22新发",
+      "icon": "🛠️",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/F1W_i-ojJiU2eCVBtfiFKQ",
+      "aid": "2247484678_1"
+    },
+    {
+      "id": 109,
+      "title": "娃的照片别只存手机，用Immich给全家建个私有相册",
+      "tag": "极客工具",
+      "views": "12-21新发",
+      "icon": "🛠️",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/SmndYK_3lV6gObu-rF_nbg",
+      "aid": "2247484673_1"
+    },
+    {
+      "id": 108,
+      "title": "巴菲特投资与认知 · 10 条经典原话",
+      "tag": "爸气实测",
+      "views": "12-02新发",
+      "icon": "📝",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/K7WefgCG5ybj1Av923_ztg",
+      "aid": "2247484660_1"
+    },
+    {
+      "id": 107,
+      "title": "插件多了，先看产地再装",
+      "tag": "AI实战",
+      "views": "11-23新发",
+      "icon": "🤖",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/D-agIxpGDB6L4TTCdyuSjg",
+      "aid": "2247484651_1"
+    },
+    {
+      "id": 106,
+      "title": "workbuddy发了1000积分和30元e卡",
+      "tag": "AI实战",
+      "views": "11-18新发",
+      "icon": "🤖",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/_7KRcAAXXNLhM22G6ywU2w",
+      "aid": "2247484640_1"
+    },
+    {
+      "id": 105,
+      "title": "智能体开小队了，权限却先锁住",
+      "tag": "AI实战",
+      "views": "11-18新发",
+      "icon": "🤖",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/pVf_i2UtyC7I8lfmOi7USQ",
+      "aid": "2247484629_1"
+    },
+    {
+      "id": 104,
+      "title": "照官方例子抄，还是踩了两个坑",
+      "tag": "极客工具",
+      "views": "11-16新发",
+      "icon": "🛠️",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/8ua-kGhMnL2Qyhf6HWMDeQ",
+      "aid": "2247484615_1"
+    },
+    {
+      "id": 103,
+      "title": "今天热门榜，都在给 AI 找监工",
+      "tag": "AI实战",
+      "views": "11-15新发",
+      "icon": "🤖",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/PMl6DJFu3KDzJV3OvDaXkg",
+      "aid": "2247484601_1"
+    },
+    {
+      "id": 102,
+      "title": "一个人扛一套业务，最累的不是活多",
+      "tag": "AI实战",
+      "views": "11-14新发",
+      "icon": "🤖",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/a1V_8b0hQFFRZtcdGagl8Q",
+      "aid": "2247484587_1"
+    },
+    {
+      "id": 101,
+      "title": "写材料最费人的不是想内容，是改格式｜一个工具箱号的 WorkBuddy 实话",
+      "tag": "AI实战",
+      "views": "11-14新发",
+      "icon": "🤖",
+      "isSticky": false,
+      "link": "https://mp.weixin.qq.com/s/5YN0QUjRixNv2noTTkQoxQ",
+      "aid": "2247484568_1"
     },
     {
       "id": 2,
