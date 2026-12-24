@@ -2,6 +2,8 @@
   {
     "title": "☕【瑞幸咖啡】加3元升杯系列15选1|多店可用",
     "tag": "超值",
+    "category": "coffee",
+    "sub": "多店通用 · 工作日提神刚需",
     "price": "¥11.9",
     "type": "jump",
     "appId": "wxde8ac0a21135c07d",
@@ -11,19 +13,23 @@
   {
     "title": "🔥【外卖】达美乐比萨|【人气爆款5选2】双比萨套餐兑换券·1张|多店可用",
     "tag": "必囤",
+    "category": "food",
+    "sub": "人气爆款5选2 · 双人分享超值",
     "price": "¥59.9",
     "type": "jump",
     "appId": "wxde8ac0a21135c07d",
     "url": "http://dpurl.cn/fW312E2z",
     "tips": ""
   },
-{
+  {
     "title": "🔥【麦当劳】24种搭配1+1堡卷小食自由拼",
-    "tag": "必囤",
-    "price": "¥23.9",
+    "tag": "6.5折",
+    "category": "food",
+    "sub": "7天热销5000+ · 麦辣鸡翅/麦香鸡/冰淇淋任拼",
+    "price": "¥22.41",
     "type": "jump",
     "appId": "wxde8ac0a21135c07d",
-    "url": "http://dpurl.cn/3owmGhFz",
+    "url": "http://dpurl.cn/1FBzzGOz",
     "tips": ""
   }
 ]
