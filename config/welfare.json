@@ -19,7 +19,11 @@
       "title": "美团红包",
       "sub": "最高66元",
       "badge": "热领",
-      "mealMatch": ["meal", "coffee", "night"],
+      "mealMatch": [
+        "meal",
+        "coffee",
+        "night"
+      ],
       "appId": "wxde8ac0a21135c07d",
       "url": "https://dpurl.cn/QzIJkeLz"
     },
@@ -30,7 +34,11 @@
       "title": "饿了么红包",
       "sub": "天天领券",
       "badge": "",
-      "mealMatch": ["meal", "coffee", "night"],
+      "mealMatch": [
+        "meal",
+        "coffee",
+        "night"
+      ],
       "appId": "wxece3a9a4c82f58c9",
       "shortLink": "#小程序://饿了么l外卖美食超市买菜水果/d8mkcvrMok4WObB"
     },
@@ -41,10 +49,13 @@
       "title": "淘宝闪购",
       "sub": "限时福利",
       "badge": "口令",
-      "mealMatch": ["coffee"],
+      "mealMatch": [
+        "coffee"
+      ],
       "type": "copy",
-      "url": "58 HU7405 1:/《XzeJUgTYJvY₴十最高20元，可叠加 备用口令:￥XzeJUgTYJvY￥ 抢券入口:https://market.m.taobao.com/app/starlink/wakeup-transit/pages/download?star_id=9249&slk_force_set_request=true&scene=bde62f1bf4194d14832dde5df5ebf6aa",
-      "tips": "全能口令已复制！请打开淘宝APP，自动识别领取"
+      "url": "￥W5Lv6qK2vXT￥/ HU7405",
+      "tips": "口令已复制！请打开淘宝APP，自动识别领取",
+      "updatedAt": "2026-12-24"
     },
     {
       "id": "jd_food",
@@ -53,7 +64,11 @@
       "title": "京东外卖",
       "sub": "大额神券",
       "badge": "推荐",
-      "mealMatch": ["meal", "coffee", "night"],
+      "mealMatch": [
+        "meal",
+        "coffee",
+        "night"
+      ],
       "appId": "wx91d27dbf599dff74",
       "url": "https://u.jd.com/AGkDTJP"
     }
