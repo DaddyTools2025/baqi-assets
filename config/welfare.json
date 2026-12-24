@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "notice": "💡 每天点餐前领一次，省下的都是宝宝奶粉钱",
+  "heroBanner": {
+    "id": "meituan_try",
+    "enabled": true,
+    "theme": "try",
+    "title": "💰 美团试吃官 | 赚现金",
+    "desc": "新人0元吃大餐，每单还有奖励",
+    "ctaText": "立即加入 ›",
+    "appId": "wxfdba1f3193621ebf",
+    "shortLink": "#小程序://美团试吃官/N7i2wVmylwp3nIi"
+  },
+  "gridItems": [
+    {
+      "id": "meituan",
+      "enabled": true,
+      "theme": "mt",
+      "title": "美团红包",
+      "sub": "最高66元",
+      "badge": "热领",
+      "mealMatch": ["meal", "coffee", "night"],
+      "appId": "wxde8ac0a21135c07d",
+      "url": "https://dpurl.cn/QzIJkeLz"
+    },
+    {
+      "id": "eleme",
+      "enabled": true,
+      "theme": "ele",
+      "title": "饿了么红包",
+      "sub": "天天领券",
+      "badge": "",
+      "mealMatch": ["meal", "coffee", "night"],
+      "appId": "wxece3a9a4c82f58c9",
+      "shortLink": "#小程序://饿了么l外卖美食超市买菜水果/d8mkcvrMok4WObB"
+    },
+    {
+      "id": "taobao",
+      "enabled": true,
+      "theme": "tb",
+      "title": "淘宝闪购",
+      "sub": "限时福利",
+      "badge": "口令",
+      "mealMatch": ["coffee"],
+      "type": "copy",
+      "url": "58 HU7405 1:/《XzeJUgTYJvY₴十最高20元，可叠加 备用口令:￥XzeJUgTYJvY￥ 抢券入口:https://market.m.taobao.com/app/starlink/wakeup-transit/pages/download?star_id=9249&slk_force_set_request=true&scene=bde62f1bf4194d14832dde5df5ebf6aa",
+      "tips": "全能口令已复制！请打开淘宝APP，自动识别领取"
+    },
+    {
+      "id": "jd_food",
+      "enabled": true,
+      "theme": "jd",
+      "title": "京东外卖",
+      "sub": "大额神券",
+      "badge": "推荐",
+      "mealMatch": ["meal", "coffee", "night"],
+      "appId": "wx91d27dbf599dff74",
+      "url": "https://u.jd.com/AGkDTJP"
+    }
+  ],
+  "banners": [
+    {
+      "id": "ctrip",
+      "enabled": true,
+      "sectionTitle": "🏨 爸气出游 & 生活特卖",
+      "theme": "ctrip",
+      "title": "携程小店 | 酒店特卖",
+      "desc": "全是爆款和当季热销酒店，省心订",
+      "ctaText": "去抢购 ›",
+      "appId": "wx0e6ed4f542fd4c7b",
+      "shortLink": "#小程序://携程旅行订酒店机票火车汽车门票/dsblJZxk5Cor7st"
+    },
+    {
+      "id": "didi_template",
+      "enabled": false,
+      "theme": "didi",
+      "title": "🚗 滴滴打车 | 领立减券",
+      "desc": "日常通勤 / 带娃出门打车先领券（填入真实链接后改 enabled:true）",
+      "ctaText": "领券打车 ›",
+      "appId": "",
+      "shortLink": ""
+    }
+  ]
+}
