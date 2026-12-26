@@ -5,12 +5,12 @@
     "id": "meituan_try",
     "enabled": true,
     "theme": "try",
-    "title": "💰 美团试吃官 | 赚现金",
-    "desc": "新人0元吃大餐，每单还有奖励",
+    "title": "💰 美团返返 · 外卖&团购每单省",
+    "desc": "报名下单秒返现，直接到微信",
     "ctaText": "立即加入 ›",
     "appId": "wxfdba1f3193621ebf",
     "shortLink": "#小程序://美团试吃官/N7i2wVmylwp3nIi",
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   "gridItems": [
     {
